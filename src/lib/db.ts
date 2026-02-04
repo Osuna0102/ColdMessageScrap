@@ -8,22 +8,35 @@ interface User {
 }
 
 interface Company {
-  id: number;
+  id: number | string;
   name: string;
   email?: string;
   phone?: string;
   website?: string;
   contacted: boolean;
   interested?: boolean;
-  userId: number;
+  userId?: number;
   messages: Message[];
   webpage?: Webpage;
   createdAt: string;
   niche?: string;
   sessionId?: string;
-  selectedForEmail: boolean;
+  selectedForEmail?: boolean;
+  selected?: boolean;
   scrapedAt?: string;
   country?: string;
+  websiteScore?: number;
+  needsRedesign?: boolean;
+  reasons?: string[];
+  addedAt?: string;
+  googleMapsData?: {
+    placeId: string;
+    rating: number;
+    totalReviews: number;
+    address: string;
+    recentReviewsCount: number;
+  };
+  whatsapp?: string;
 }
 
 interface Message {

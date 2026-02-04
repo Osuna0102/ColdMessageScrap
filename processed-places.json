@@ -1,0 +1,2351 @@
+{
+  "places": {
+    "café_singular_-_café_de_especialidad_y_alta_pastelería_cali": {
+      "name": "Café Singular - Café de Especialidad y Alta Pastelería",
+      "category": "cafetería",
+      "processedAt": "2026-01-30T05:55:36.807Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "café_alsacia_cali": {
+      "name": "Café Alsacia",
+      "category": "cafetería",
+      "processedAt": "2026-01-30T05:55:36.807Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "natal_coffee_cali": {
+      "name": "NATAL COFFEE",
+      "category": "cafetería",
+      "processedAt": "2026-01-30T05:55:36.807Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "trinitario_coffee_alameda_-_tienda_de_cafe_cali_cali": {
+      "name": "Trinitario Coffee Alameda - Tienda de Cafe Cali",
+      "category": "cafetería",
+      "processedAt": "2026-01-30T05:55:36.807Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "café_gardenia_río_cali": {
+      "name": "Café Gardenia Río",
+      "category": "cafetería",
+      "processedAt": "2026-01-30T05:55:36.807Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "now_café_cali": {
+      "name": "Now Café",
+      "category": "cafetería",
+      "processedAt": "2026-01-30T05:55:36.807Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "casa_d'amore_cali": {
+      "name": "Casa D'Amore",
+      "category": "cafetería",
+      "processedAt": "2026-01-30T05:55:36.807Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "rutina_café_cali": {
+      "name": "Rutina Café",
+      "category": "cafetería",
+      "processedAt": "2026-01-30T05:55:36.807Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "maría_sabores_-_restaurante_cali_cali": {
+      "name": "María Sabores - restaurante Cali",
+      "category": "restaurante",
+      "processedAt": "2026-01-30T05:55:56.084Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "fogón_criollo_la_28_cali": {
+      "name": "Fogón criollo la 28",
+      "category": "restaurante",
+      "processedAt": "2026-01-30T05:55:56.084Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "la_terna_restaurante_bar_cali": {
+      "name": "La Terna Restaurante Bar",
+      "category": "restaurante",
+      "processedAt": "2026-01-30T05:55:56.084Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "sj_barber_shop_2019_cali": {
+      "name": "SJ BARBER SHOP 2019",
+      "category": "barbería",
+      "processedAt": "2026-01-30T05:56:22.506Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "la_fama_barber_shop_cali": {
+      "name": "La Fama Barber Shop",
+      "category": "barbería",
+      "processedAt": "2026-01-30T05:56:22.506Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "the_cartel_barber_shop_-_internacional_barber_shop_cali": {
+      "name": "The Cartel Barber Shop - Internacional Barber Shop",
+      "category": "barbería",
+      "processedAt": "2026-01-30T05:56:22.506Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "barbershop_stilo_americano_two_💈by_georgio_diaz_cali": {
+      "name": "BarberShop Stilo Americano two 💈by Georgio Diaz",
+      "category": "barbería",
+      "processedAt": "2026-01-30T05:56:22.506Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "barbería_suave_cali": {
+      "name": "Barbería Suave",
+      "category": "barbería",
+      "processedAt": "2026-01-30T05:56:22.506Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "latin_barber_cali_|_barberia_|_peluqueria_|_sala_de_uñas_|_bar_cali": {
+      "name": "LATIN BARBER CALI | BARBERIA | PELUQUERIA | SALA DE UÑAS | BAR",
+      "category": "barbería",
+      "processedAt": "2026-01-30T05:56:22.506Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "the_king's_barber_shop_cali": {
+      "name": "The king's Barber Shop",
+      "category": "barbería",
+      "processedAt": "2026-01-30T05:56:22.506Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "daniels_peluqueros_cali": {
+      "name": "Daniels Peluqueros",
+      "category": "peluquería",
+      "processedAt": "2026-01-30T05:57:21.598Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "peluqueria_novastyle_cali": {
+      "name": "Peluqueria NovaStyle",
+      "category": "peluquería",
+      "processedAt": "2026-01-30T05:57:21.598Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "fq_peluqueria_cali": {
+      "name": "FQ PELUQUERIA",
+      "category": "peluquería",
+      "processedAt": "2026-01-30T05:57:21.598Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "blond_peluquería_cali": {
+      "name": "Blond Peluquería",
+      "category": "peluquería",
+      "processedAt": "2026-01-30T05:57:21.598Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "marcelo's_peluquería_cali-cortes_bob_cali-corte_capas_cali-cortes_pixie_cali-balayage_cali-academia_de_belleza_cali_cali": {
+      "name": "Marcelo's Peluquería Cali-Cortes bob Cali-Corte capas cali-Cortes pixie Cali-Balayage Cali-Academia de belleza Cali",
+      "category": "peluquería",
+      "processedAt": "2026-01-30T05:57:21.598Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "nostra_peluquería_cali_cali": {
+      "name": "NOSTRA PELUQUERíA CALI",
+      "category": "peluquería",
+      "processedAt": "2026-01-30T05:57:21.598Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "fc_peluquería_&_spa_by_fernando_castillo_cali": {
+      "name": "FC PELUQUERÍA & SPA BY FERNANDO CASTILLO",
+      "category": "peluquería",
+      "processedAt": "2026-01-30T05:57:21.598Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "smart_fit_primavera_cali_cali": {
+      "name": "Smart Fit Primavera Cali",
+      "category": "gimnasio",
+      "processedAt": "2026-01-30T05:58:40.820Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "smart_fit_-_éxito_simon_bolívar_cali": {
+      "name": "Smart Fit - Éxito Simon Bolívar",
+      "category": "gimnasio",
+      "processedAt": "2026-01-30T05:58:40.820Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "tauros_gym_cali": {
+      "name": "Tauros Gym",
+      "category": "gimnasio",
+      "processedAt": "2026-01-30T05:58:40.820Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "leandro_gym_|_nueva_floresta_|_gimnasio_|_box_crossfit_cali": {
+      "name": "Leandro Gym | Nueva Floresta | Gimnasio | Box Crossfit",
+      "category": "gimnasio",
+      "processedAt": "2026-01-30T05:58:40.820Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "centro_de_acondicionamiento_físico_x-gym_cali": {
+      "name": "Centro de Acondicionamiento Físico X-GYM",
+      "category": "gimnasio",
+      "processedAt": "2026-01-30T05:58:40.820Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "cardios_gym_sede_independencia_cali": {
+      "name": "CARDIOS GYM SEDE INDEPENDENCIA",
+      "category": "gimnasio",
+      "processedAt": "2026-01-30T05:58:40.820Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "megafitness_cali": {
+      "name": "MEGAFITNESS",
+      "category": "gimnasio",
+      "processedAt": "2026-01-30T05:58:40.820Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "vivefit_ciudad_modelo_cali": {
+      "name": "VIVEFIT CIUDAD MODELO",
+      "category": "gimnasio",
+      "processedAt": "2026-01-30T05:58:40.820Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "dominar_gym_villa_del_lago_cali": {
+      "name": "Dominar GYM Villa del Lago",
+      "category": "gimnasio",
+      "processedAt": "2026-01-30T05:58:40.820Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "la_miga_de_oro_cali": {
+      "name": "La miga de Oro",
+      "category": "panadería",
+      "processedAt": "2026-01-30T05:58:51.496Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "panadería_berlín_cali": {
+      "name": "Panadería Berlín",
+      "category": "panadería",
+      "processedAt": "2026-01-30T05:58:51.496Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "panadería_y_pastelería_paris_cali": {
+      "name": "Panadería y Pastelería Paris",
+      "category": "panadería",
+      "processedAt": "2026-01-30T05:58:51.496Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "casa_blanca_panadería_y_pastelería_cali": {
+      "name": "Casa Blanca Panadería y Pastelería",
+      "category": "panadería",
+      "processedAt": "2026-01-30T05:58:51.496Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "heladería_akuarius_cali": {
+      "name": "Heladería AKUARIUS",
+      "category": "heladería",
+      "processedAt": "2026-01-30T05:59:21.493Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "heladería_la_casita_cali": {
+      "name": "Heladería La Casita",
+      "category": "heladería",
+      "processedAt": "2026-01-30T05:59:21.493Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "heladería_d’lis_nueva_floresta_cali_cali": {
+      "name": "Heladería d’lis Nueva Floresta Cali",
+      "category": "heladería",
+      "processedAt": "2026-01-30T05:59:21.493Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "montallegro_gelateria_artigianale_italiana_cali": {
+      "name": "Montallegro Gelateria Artigianale Italiana",
+      "category": "heladería",
+      "processedAt": "2026-01-30T05:59:21.493Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "d'corpus_spa_cali": {
+      "name": "D'Corpus Spa",
+      "category": "spa",
+      "processedAt": "2026-01-30T06:01:22.840Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "corpobello_medical_spa_cali": {
+      "name": "Corpobello Medical Spa",
+      "category": "spa",
+      "processedAt": "2026-01-30T06:01:22.840Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "prana_spa_cali": {
+      "name": "Prana Spa",
+      "category": "spa",
+      "processedAt": "2026-01-30T06:01:22.840Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "say_spa_cali_cali": {
+      "name": "Say Spa Cali",
+      "category": "spa",
+      "processedAt": "2026-01-30T06:01:22.840Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "novus_spa_cali": {
+      "name": "NOVUS Spa",
+      "category": "spa",
+      "processedAt": "2026-01-30T06:01:22.840Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "azul_spa_cali": {
+      "name": "Azul Spa",
+      "category": "spa",
+      "processedAt": "2026-01-30T06:01:22.840Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "sabai_spa_tailandes_-_ciudad_jardín_cali": {
+      "name": "Sabai Spa Tailandes - Ciudad Jardín",
+      "category": "spa",
+      "processedAt": "2026-01-30T06:01:22.840Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "tropical_spa_eventos_cali": {
+      "name": "Tropical Spa Eventos",
+      "category": "spa",
+      "processedAt": "2026-01-30T06:01:22.840Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "spa_deluxe_by_andréa_ospina_cali": {
+      "name": "SPA DELUXE BY ANDRÉA OSPINA",
+      "category": "spa",
+      "processedAt": "2026-01-30T06:01:22.840Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "bloom_spa_cali": {
+      "name": "BLOOM SPA",
+      "category": "spa",
+      "processedAt": "2026-01-30T06:01:22.840Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "majo_spa_-_hotel_spiwak_chipichape_cali": {
+      "name": "MAJO SPA - Hotel Spiwak Chipichape",
+      "category": "spa",
+      "processedAt": "2026-01-30T06:01:22.840Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "colorgy_spa_cali": {
+      "name": "COLORGY Spa",
+      "category": "spa",
+      "processedAt": "2026-01-30T06:01:22.840Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "mv_spa_cali_recovery_house_cali": {
+      "name": "MV Spa Cali Recovery House",
+      "category": "spa",
+      "processedAt": "2026-01-30T06:01:22.840Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "peluqueria_sandra_aguirre_cali": {
+      "name": "PELUQUERIA SANDRA AGUIRRE",
+      "category": "peluquería",
+      "processedAt": "2026-01-30T07:57:50.240Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "kiwi_spa_cali": {
+      "name": "Kiwi Spa",
+      "category": "spa",
+      "processedAt": "2026-01-30T07:59:41.313Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "avant-garde_salón_cali": {
+      "name": "Avant-garde salón",
+      "category": "salón de belleza",
+      "processedAt": "2026-01-30T08:00:43.467Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "la_crespería_cali": {
+      "name": "La Crespería",
+      "category": "salón de belleza",
+      "processedAt": "2026-01-30T08:00:43.467Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "azuleza_uñas_y_pestañas_spa_-_nails_and_lashes_spa_cali": {
+      "name": "Azuleza Uñas y Pestañas Spa - Nails and Lashes Spa",
+      "category": "salón de belleza",
+      "processedAt": "2026-01-30T08:00:43.467Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "daylash_beauty_bar_|_labios_|_cejas_|_pestañas_|_faciales_cali": {
+      "name": "Daylash Beauty Bar | Labios | Cejas | Pestañas | Faciales",
+      "category": "salón de belleza",
+      "processedAt": "2026-01-30T08:00:43.467Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "centro_de_estética_cali,_best_body_cali": {
+      "name": "Centro de Estética Cali, Best Body",
+      "category": "centro de estética",
+      "processedAt": "2026-01-30T08:02:29.299Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "silueta_y_stylo_centro_de_estética_y_spa_cali": {
+      "name": "Silueta y Stylo Centro de Estética y Spa",
+      "category": "centro de estética",
+      "processedAt": "2026-01-30T08:02:29.299Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "centro_de_estetica_nuevos_cambios_cali": {
+      "name": "Centro de Estetica Nuevos Cambios",
+      "category": "centro de estética",
+      "processedAt": "2026-01-30T08:02:29.299Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "mujer_bonita_centro_de_estetica_cali": {
+      "name": "Mujer Bonita Centro de Estetica",
+      "category": "centro de estética",
+      "processedAt": "2026-01-30T08:02:29.299Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "centro_de_estética_renacer_cali": {
+      "name": "Centro de Estética RENACER",
+      "category": "centro de estética",
+      "processedAt": "2026-01-30T08:02:29.299Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "centro_de_estética_y_spa_sol_y_luna_cali": {
+      "name": "Centro de Estética y Spa Sol y Luna",
+      "category": "centro de estética",
+      "processedAt": "2026-01-30T08:02:29.299Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "estetica_integral_del_valle_cali": {
+      "name": "ESTETICA INTEGRAL DEL VALLE",
+      "category": "centro de estética",
+      "processedAt": "2026-01-30T08:02:29.299Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "miralash_cali": {
+      "name": "Miralash",
+      "category": "centro de estética",
+      "processedAt": "2026-01-30T08:02:29.299Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "cali_nails_&_lashes_cali": {
+      "name": "Cali Nails & Lashes",
+      "category": "uñas y pestañas",
+      "processedAt": "2026-01-30T08:03:33.277Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "uñas_&_pestañas_cali": {
+      "name": "Uñas & Pestañas",
+      "category": "uñas y pestañas",
+      "processedAt": "2026-01-30T08:03:33.277Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "uñas_y_belleza_dj_cali": {
+      "name": "Uñas y Belleza DJ",
+      "category": "uñas y pestañas",
+      "processedAt": "2026-01-30T08:03:33.277Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "uñas_cali_las_santisimas_cali": {
+      "name": "Uñas Cali LAS SANTISIMAS",
+      "category": "uñas y pestañas",
+      "processedAt": "2026-01-30T08:03:33.277Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "salón_de_uñas_|_cm_studio_|_manicura_profesional_cali": {
+      "name": "Salón de Uñas | CM STUDIO | Manicura Profesional",
+      "category": "uñas y pestañas",
+      "processedAt": "2026-01-30T08:03:33.277Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "cejas_&_pestañas_spa_cali": {
+      "name": "Cejas & Pestañas Spa",
+      "category": "uñas y pestañas",
+      "processedAt": "2026-01-30T08:03:33.277Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "cali:_masajes_relajantes_y_terapéuticos_cali": {
+      "name": "Cali: Masajes relajantes y terapéuticos",
+      "category": "centro de masajes",
+      "processedAt": "2026-01-30T08:05:15.477Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "𝗦𝘂𝗸𝗵𝗮_*la_expresión_del_alma*_cali": {
+      "name": "𝗦𝘂𝗸𝗵𝗮 *La expresión del alma*",
+      "category": "centro de masajes",
+      "processedAt": "2026-01-30T08:05:15.477Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "termo_masajes_frangel_servicios_cali_cali": {
+      "name": "Termo Masajes Frangel servicios cali",
+      "category": "centro de masajes",
+      "processedAt": "2026-01-30T08:05:15.477Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "spa_sakura_cali": {
+      "name": "SPA SAKURA",
+      "category": "centro de masajes",
+      "processedAt": "2026-01-30T08:05:15.477Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "body_piercing_&_tattoo_karime_rodríguez_cali": {
+      "name": "Body Piercing & Tattoo Karime Rodríguez",
+      "category": "tatuajes",
+      "processedAt": "2026-01-30T08:06:25.096Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "inked_tattoo_shop_cali_cali": {
+      "name": "INKED TATTOO SHOP CALI",
+      "category": "tatuajes",
+      "processedAt": "2026-01-30T08:06:25.096Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "santa_sangre_tattoo_studio_-_arte_corporal_cali": {
+      "name": "SANTA SANGRE Tattoo Studio - Arte Corporal",
+      "category": "tatuajes",
+      "processedAt": "2026-01-30T08:06:25.096Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "rasec_tattoo_studio_cali": {
+      "name": "RASEC TATTOO STUDIO",
+      "category": "tatuajes",
+      "processedAt": "2026-01-30T08:06:25.096Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "álvaro_calle_-_tattoo_realink_studio_cali": {
+      "name": "Álvaro Calle - Tattoo Realink Studio",
+      "category": "tatuajes",
+      "processedAt": "2026-01-30T08:06:25.096Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "yuna_alvear_tattoo_cali": {
+      "name": "Yuna Alvear Tattoo",
+      "category": "tatuajes",
+      "processedAt": "2026-01-30T08:06:25.096Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "venus_depilación_intima_femenina_cali": {
+      "name": "Venus Depilación intima femenina",
+      "category": "depilación",
+      "processedAt": "2026-01-30T08:07:38.773Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "sala_de_depilación_arathel_cali": {
+      "name": "Sala de depilación ARATHEL",
+      "category": "depilación",
+      "processedAt": "2026-01-30T08:07:38.773Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "andrea_estilos_cali": {
+      "name": "ANDREA ESTILOS",
+      "category": "depilación",
+      "processedAt": "2026-01-30T08:07:38.773Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "naty_depilación_cali_cali": {
+      "name": "Naty Depilación Cali",
+      "category": "depilación",
+      "processedAt": "2026-01-30T08:07:38.773Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "lumipiel_depilación_láser_center_cali": {
+      "name": "Lumipiel Depilación Láser Center",
+      "category": "depilación",
+      "processedAt": "2026-01-30T08:07:38.773Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "majestic_centro_de_depilación_corporal_en_frío_cali": {
+      "name": "Majestic Centro De Depilación Corporal En Frío",
+      "category": "depilación",
+      "processedAt": "2026-01-30T08:07:38.773Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "nova_center_cali": {
+      "name": "NOVA CENTER",
+      "category": "depilación",
+      "processedAt": "2026-01-30T08:07:38.773Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "stefy_molinar_makeup_studio_cali": {
+      "name": "Stefy Molinar Makeup Studio",
+      "category": "maquillaje profesional",
+      "processedAt": "2026-01-30T08:08:21.122Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "jennifer_colina_makeup_star_cali": {
+      "name": "Jennifer Colina Makeup Star",
+      "category": "maquillaje profesional",
+      "processedAt": "2026-01-30T08:08:21.122Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "danimakeups_studio_cali": {
+      "name": "Danimakeups Studio",
+      "category": "maquillaje profesional",
+      "processedAt": "2026-01-30T08:08:21.122Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "studio_almendra_rodriguez_pmu_academy_cali": {
+      "name": "Studio Almendra Rodriguez PMU Academy",
+      "category": "maquillaje profesional",
+      "processedAt": "2026-01-30T08:08:21.122Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "nani_makeup_cali": {
+      "name": "Nani Makeup",
+      "category": "maquillaje profesional",
+      "processedAt": "2026-01-30T08:08:21.122Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "maquillaje_permanente_andres_londoño_cali": {
+      "name": "MAQUILLAJE PERMANENTE Andres Londoño",
+      "category": "maquillaje profesional",
+      "processedAt": "2026-01-30T08:08:21.122Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "tauros_fit_cali": {
+      "name": "TAUROS FIT",
+      "category": "gimnasio",
+      "processedAt": "2026-01-30T08:09:42.511Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "scorpions_funcional_box_cali": {
+      "name": "Scorpions Funcional Box",
+      "category": "crossfit",
+      "processedAt": "2026-01-30T08:10:27.123Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "burn_off_box_crossfit_training_y_sfm_fisioterapia_cali": {
+      "name": "Burn off Box Crossfit Training y SFM Fisioterapia",
+      "category": "crossfit",
+      "processedAt": "2026-01-30T08:10:27.123Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "vayus_cali_cali": {
+      "name": "vayus cali",
+      "category": "yoga",
+      "processedAt": "2026-01-30T08:11:42.146Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "zoma_studio_de_yoga~pilates,_respiración_y_meditación_cali": {
+      "name": "Zoma studio de yoga~pilates, respiración y meditación",
+      "category": "yoga",
+      "processedAt": "2026-01-30T08:11:42.146Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "yoga_&_romo_cali": {
+      "name": "Yoga & Romo",
+      "category": "yoga",
+      "processedAt": "2026-01-30T08:11:42.146Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "havana_hostel_&_dance_school_cali": {
+      "name": "Havana Hostel & Dance School",
+      "category": "yoga",
+      "processedAt": "2026-01-30T08:11:42.146Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "pilates_body_center_cali": {
+      "name": "Pilates Body Center",
+      "category": "pilates",
+      "processedAt": "2026-01-30T08:12:30.010Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "zona_pilates_-_pilates_cali_|_yoga,_clases_de_pilates_cali": {
+      "name": "Zona Pilates - Pilates Cali | Yoga, Clases de Pilates",
+      "category": "pilates",
+      "processedAt": "2026-01-30T08:12:30.010Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "estudio_25_pilates_cali": {
+      "name": "ESTUDIO 25 PILATES",
+      "category": "pilates",
+      "processedAt": "2026-01-30T08:12:30.010Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "vitality_pilates_studio_cali": {
+      "name": "VITALITY Pilates Studio",
+      "category": "pilates",
+      "processedAt": "2026-01-30T08:12:30.010Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "fisioterapia_especilizada_soat_cali": {
+      "name": "Fisioterapia Especilizada Soat",
+      "category": "fisioterapia",
+      "processedAt": "2026-01-30T08:13:20.719Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "hometherapy_cali_cali": {
+      "name": "Hometherapy Cali",
+      "category": "fisioterapia",
+      "processedAt": "2026-01-30T08:13:20.719Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "fisioterapia_centro_especializado_cali": {
+      "name": "Fisioterapia Centro Especializado",
+      "category": "fisioterapia",
+      "processedAt": "2026-01-30T08:13:20.719Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "salud_e_imagen_centro_de_rehabilitacion_y_acondicionamiento_fisico_ips_sas_cali": {
+      "name": "Salud e Imagen Centro de Rehabilitacion y Acondicionamiento Fisico IPS SAS",
+      "category": "fisioterapia",
+      "processedAt": "2026-01-30T08:13:20.719Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "s.e.r._servicios_de_especialistas_en_rehabilitacion_cali": {
+      "name": "S.E.R. SERVICIOS DE ESPECIALISTAS EN REHABILITACION",
+      "category": "fisioterapia",
+      "processedAt": "2026-01-30T08:13:20.719Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "servicio_medico_y_provivir_lab._cali": {
+      "name": "Servicio Medico y Provivir Lab.",
+      "category": "fisioterapia",
+      "processedAt": "2026-01-30T08:13:20.719Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "fisiointegral.cg_cali": {
+      "name": "fisiointegral.cg",
+      "category": "fisioterapia",
+      "processedAt": "2026-01-30T08:13:20.719Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "dr._andrés_rodríguez_vergara_(nutricionista_dietista_en_cali)_cali": {
+      "name": "Dr. Andrés Rodríguez Vergara (Nutricionista Dietista en Cali)",
+      "category": "nutricionista",
+      "processedAt": "2026-01-30T08:14:27.662Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "dra._sandra_patricia_alfaro_cali": {
+      "name": "Dra. Sandra Patricia Alfaro",
+      "category": "nutricionista",
+      "processedAt": "2026-01-30T08:14:27.662Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "nutricionista_maria_isabel_marin_toro_cali": {
+      "name": "NUTRICIONISTA MARIA ISABEL MARIN TORO",
+      "category": "nutricionista",
+      "processedAt": "2026-01-30T08:14:27.662Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "revive+nutrición_cali": {
+      "name": "Revive+Nutrición",
+      "category": "nutricionista",
+      "processedAt": "2026-01-30T08:14:27.662Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "fabio_rojas_nutricionista_deportivo_cali": {
+      "name": "Fabio Rojas Nutricionista Deportivo",
+      "category": "nutricionista",
+      "processedAt": "2026-01-30T08:14:27.662Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "clínica_veterinaria_mr_dog_cali": {
+      "name": "Clínica Veterinaria Mr Dog",
+      "category": "veterinaria",
+      "processedAt": "2026-01-30T08:15:51.701Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "veterinaria_servivet_24_horas_cali": {
+      "name": "Veterinaria Servivet 24 Horas",
+      "category": "veterinaria",
+      "processedAt": "2026-01-30T08:15:51.701Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "dogspital_emergencias_veterinarias_cali": {
+      "name": "Dogspital Emergencias Veterinarias",
+      "category": "veterinaria",
+      "processedAt": "2026-01-30T08:15:51.701Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "athenea_hospital_veterinario_cali-atencion_mascotas_24_horas_cali-veterinario_24_horas_cali-veterinaria_24_horas_cali": {
+      "name": "Athenea Hospital Veterinario Cali-Atencion mascotas 24 Horas Cali-Veterinario 24 horas Cali-veterinaria 24 horas",
+      "category": "veterinaria",
+      "processedAt": "2026-01-30T08:15:51.701Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "clínica_veterinaria_alfa_urgencias_24_horas_cali": {
+      "name": "Clínica Veterinaria Alfa Urgencias 24 horas",
+      "category": "veterinaria",
+      "processedAt": "2026-01-30T08:15:51.701Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "clínica_veterinaria_como_reyes_24_horas_cali": {
+      "name": "Clínica veterinaria Como Reyes 24 horas",
+      "category": "veterinaria",
+      "processedAt": "2026-01-30T08:15:51.701Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "clínica_veterinaria_bribrecan_cali": {
+      "name": "Clínica Veterinaria Bribrecan",
+      "category": "veterinaria",
+      "processedAt": "2026-01-30T08:15:51.701Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "hospital_veterinario_san_bernardo_cali": {
+      "name": "Hospital Veterinario San Bernardo",
+      "category": "veterinaria",
+      "processedAt": "2026-01-30T08:15:51.701Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "animal_center_clínica_veterinaria_cali": {
+      "name": "Animal Center Clínica Veterinaria",
+      "category": "veterinaria",
+      "processedAt": "2026-01-30T08:15:51.701Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "optica_naranjo_cali": {
+      "name": "Optica Naranjo",
+      "category": "óptica",
+      "processedAt": "2026-01-30T08:16:37.095Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "opticas_a&s_cali": {
+      "name": "Opticas A&S",
+      "category": "óptica",
+      "processedAt": "2026-01-30T08:16:37.095Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "optivisual_de_cali_-_óptica_cali": {
+      "name": "Optivisual De Cali - Óptica",
+      "category": "óptica",
+      "processedAt": "2026-01-30T08:16:37.095Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "optica_valle_cosmocentro_cali": {
+      "name": "Optica Valle Cosmocentro",
+      "category": "óptica",
+      "processedAt": "2026-01-30T08:16:37.095Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "opticare_cali_cali": {
+      "name": "OPTICARE CALI",
+      "category": "óptica",
+      "processedAt": "2026-01-30T08:16:37.095Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "óptica_mi_cali_cali": {
+      "name": "ÓPTICA MI CALI",
+      "category": "óptica",
+      "processedAt": "2026-01-30T08:16:37.095Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "óptica_alemana_cali_-_sur_cali": {
+      "name": "Óptica Alemana Cali - Sur",
+      "category": "óptica",
+      "processedAt": "2026-01-30T08:16:37.095Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "optica_optivisual_del_valle_cali": {
+      "name": "Optica Optivisual Del Valle",
+      "category": "óptica",
+      "processedAt": "2026-01-30T08:16:37.095Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "clinica_orthodentx_cali": {
+      "name": "Clinica Orthodentx",
+      "category": "consultorio odontológico",
+      "processedAt": "2026-01-30T08:17:22.276Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "odontosocial_24_horas_cali": {
+      "name": "Odontosocial 24 horas",
+      "category": "consultorio odontológico",
+      "processedAt": "2026-01-30T08:17:22.276Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "consultorio_odontológico_edgar_rodrigo_muñoz_cali": {
+      "name": "Consultorio Odontológico Edgar Rodrigo Muñoz",
+      "category": "consultorio odontológico",
+      "processedAt": "2026-01-30T08:17:22.276Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "clinica_odontologica_glahden_cali": {
+      "name": "Clinica odontologica Glahden",
+      "category": "consultorio odontológico",
+      "processedAt": "2026-01-30T08:17:22.276Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "christian_urrego_odontología_|_odontólogo_en_cali_y_jamundí_|_limpieza_dental,_coronas_y_blanqueamiento_cali": {
+      "name": "Christian Urrego Odontología | Odontólogo en Cali y Jamundí | Limpieza Dental, Coronas y Blanqueamiento",
+      "category": "consultorio odontológico",
+      "processedAt": "2026-01-30T08:17:22.276Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "actualidad_oral_cali": {
+      "name": "ACTUALIDAD ORAL",
+      "category": "consultorio odontológico",
+      "processedAt": "2026-01-30T08:17:22.276Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "clínica_odontológica_en_cali_dentatech_⭐_⭐_⭐_⭐_⭐_sede_centro_|_diseño_de_sonrisa_|_odontología_en_cali_cali": {
+      "name": "Clínica Odontológica en Cali DentaTech ⭐ ⭐ ⭐ ⭐ ⭐ Sede Centro | Diseño de sonrisa | Odontología en Cali",
+      "category": "consultorio odontológico",
+      "processedAt": "2026-01-30T08:17:22.276Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "abogado_de_familia_cali_-_peña&cardona_abogados_cali": {
+      "name": "ABOGADO DE FAMILIA CALI - PEÑA&CARDONA ABOGADOS",
+      "category": "abogado",
+      "processedAt": "2026-01-30T08:18:55.765Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "ferreira_asociados_-_abogados_cali": {
+      "name": "FERREIRA ASOCIADOS - abogados",
+      "category": "abogado",
+      "processedAt": "2026-01-30T08:18:55.765Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "valentina_marin_/_abogada_cali_cali": {
+      "name": "VALENTINA MARIN / Abogada Cali",
+      "category": "abogado",
+      "processedAt": "2026-01-30T08:18:55.765Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "mbarbosalex_abogados_cali": {
+      "name": "Mbarbosalex Abogados",
+      "category": "abogado",
+      "processedAt": "2026-01-30T08:18:55.765Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "brunal_abogados_cali": {
+      "name": "Brunal Abogados",
+      "category": "abogado",
+      "processedAt": "2026-01-30T08:18:55.765Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "chaux_jaramillo_abogados_|_abogados_en_cali_cali": {
+      "name": "Chaux Jaramillo Abogados | Abogados en Cali",
+      "category": "abogado",
+      "processedAt": "2026-01-30T08:18:55.765Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "sandra_hernandez_y_yojanier_gomez_abogados_pensiones_cali_cali": {
+      "name": "SANDRA HERNANDEZ Y YOJANIER GOMEZ ABOGADOS PENSIONES CALI",
+      "category": "abogado",
+      "processedAt": "2026-01-30T08:18:55.765Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "mejía_abogados_cali": {
+      "name": "Mejía Abogados",
+      "category": "abogado",
+      "processedAt": "2026-01-30T08:18:55.765Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "santodomingo_y_castro_abogados_cali": {
+      "name": "Santodomingo y Castro Abogados",
+      "category": "abogado",
+      "processedAt": "2026-01-30T08:18:55.765Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "opyt_consulting_|_contadores_públicos_en_cali_cali": {
+      "name": "OPYT Consulting | Contadores Públicos en Cali",
+      "category": "contador",
+      "processedAt": "2026-01-30T08:19:10.493Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "mi_agenda_contable_cali": {
+      "name": "Mi agenda contable",
+      "category": "contador",
+      "processedAt": "2026-01-30T08:19:10.493Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "decasas_campestres_modernas_|_arquitectos_cali_-_diseño&construcción_cali": {
+      "name": "DECASAS Campestres Modernas | Arquitectos Cali - Diseño&Construcción",
+      "category": "arquitecto",
+      "processedAt": "2026-01-30T08:19:42.865Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "som_studio_arquitectos_cali": {
+      "name": "SOM STUDIO ARQUITECTOS",
+      "category": "arquitecto",
+      "processedAt": "2026-01-30T08:19:42.865Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "estampados_ilusion_creativa,_agencia_publicitaria_cali": {
+      "name": "Estampados ilusion Creativa, Agencia Publicitaria",
+      "category": "diseñador gráfico",
+      "processedAt": "2026-01-30T08:20:25.936Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "bi_casa_creativa_-_branding_y_diseño_de_marcas_-_producción_audiovisual_cali": {
+      "name": "Bi Casa Creativa - Branding y diseño de marcas - Producción Audiovisual",
+      "category": "diseñador gráfico",
+      "processedAt": "2026-01-30T08:20:25.936Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "stand_escenografía_&_exhibición_cali": {
+      "name": "Stand Escenografía & Exhibición",
+      "category": "diseñador gráfico",
+      "processedAt": "2026-01-30T08:20:25.936Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "larmaries_cali": {
+      "name": "Larmaries",
+      "category": "diseñador gráfico",
+      "processedAt": "2026-01-30T08:20:25.936Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "taba_cali": {
+      "name": "TABA",
+      "category": "diseñador gráfico",
+      "processedAt": "2026-01-30T08:20:25.936Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "karen_ortiz_photography_-_fotógrafa_en_cali_cali": {
+      "name": "Karen Ortiz Photography - Fotógrafa en Cali",
+      "category": "fotógrafo",
+      "processedAt": "2026-01-30T08:21:48.372Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "hama_foto_estudio_-_fotografía_y_estudios_fotográficos_-fotógrafo_cali_-bodas_cali": {
+      "name": "HAMA FOTO ESTUDIO - Fotografía y Estudios Fotográficos -Fotógrafo Cali -BODAS",
+      "category": "fotógrafo",
+      "processedAt": "2026-01-30T08:21:48.372Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "fotógrafo_en_cali_-_cristian_solis_-_fotografía_profesional_-_tomas_con_dron_-_video_cali": {
+      "name": "Fotógrafo en Cali - Cristian Solis - Fotografía Profesional - Tomas con Dron - Video",
+      "category": "fotógrafo",
+      "processedAt": "2026-01-30T08:21:48.372Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "shooting_fotografia_cali": {
+      "name": "Shooting Fotografia",
+      "category": "fotógrafo",
+      "processedAt": "2026-01-30T08:21:48.372Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "keepinmind_fotografía_&_diseño_cali": {
+      "name": "Keepinmind Fotografía & Diseño",
+      "category": "fotógrafo",
+      "processedAt": "2026-01-30T08:21:48.372Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "fotografia_lina_yusty_cali": {
+      "name": "Fotografia Lina Yusty",
+      "category": "fotógrafo",
+      "processedAt": "2026-01-30T08:21:48.372Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "impacto_visual_fotografía_cali": {
+      "name": "Impacto visual fotografía",
+      "category": "fotógrafo",
+      "processedAt": "2026-01-30T08:21:48.372Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "fotos_&_cuadros_cali_cali": {
+      "name": "FOTOS & CUADROS CALI",
+      "category": "fotógrafo",
+      "processedAt": "2026-01-30T08:21:48.372Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "estudio_fotografico_dannyvillegas_ph_cali": {
+      "name": "Estudio Fotografico Dannyvillegas_ph",
+      "category": "fotógrafo",
+      "processedAt": "2026-01-30T08:21:48.372Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "rocha_publicidad_cali": {
+      "name": "Rocha Publicidad",
+      "category": "agencia de publicidad",
+      "processedAt": "2026-01-30T08:22:39.543Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "w_publicidad_colombia_cali": {
+      "name": "W Publicidad Colombia",
+      "category": "agencia de publicidad",
+      "processedAt": "2026-01-30T08:22:39.544Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "prado_agencia_publicitaria_cali": {
+      "name": "Prado Agencia Publicitaria",
+      "category": "agencia de publicidad",
+      "processedAt": "2026-01-30T08:22:39.544Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "johnny_publicidad_cali": {
+      "name": "JOHNNY PUBLICIDAD",
+      "category": "agencia de publicidad",
+      "processedAt": "2026-01-30T08:22:39.544Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "ampad_marketing_publicidad_arte_y_diseño_cali": {
+      "name": "Ampad Marketing Publicidad Arte y Diseño",
+      "category": "agencia de publicidad",
+      "processedAt": "2026-01-30T08:22:39.544Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "dh_asesorías_david_herrera_cali": {
+      "name": "DH Asesorías David Herrera",
+      "category": "consultoría",
+      "processedAt": "2026-01-30T08:22:56.023Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "viajes_guiaplanet_agencia_de_viajes_cali": {
+      "name": "VIAJES GUIAPLANET Agencia de Viajes",
+      "category": "agencia de viajes",
+      "processedAt": "2026-01-30T08:24:53.349Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "katio_travel_cali_cali": {
+      "name": "Katio Travel Cali",
+      "category": "agencia de viajes",
+      "processedAt": "2026-01-30T08:24:53.349Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "royal_travels_agencia_de_viajes_cali": {
+      "name": "Royal Travels Agencia de viajes",
+      "category": "agencia de viajes",
+      "processedAt": "2026-01-30T08:24:53.349Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "vamos_de_paseo_cali_cali": {
+      "name": "Vamos de paseo Cali",
+      "category": "agencia de viajes",
+      "processedAt": "2026-01-30T08:24:53.349Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "agencia_de_viajes_alma_por_el_mundo_cali": {
+      "name": "AGENCIA DE VIAJES ALMA POR EL MUNDO",
+      "category": "agencia de viajes",
+      "processedAt": "2026-01-30T08:24:53.349Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "intercontinental_travel_cali": {
+      "name": "Intercontinental Travel",
+      "category": "agencia de viajes",
+      "processedAt": "2026-01-30T08:24:53.349Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "paraiso_tour_s._a._s._cali": {
+      "name": "Paraiso Tour S. A. S.",
+      "category": "agencia de viajes",
+      "processedAt": "2026-01-30T08:24:53.349Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "viajes_continentales_cali": {
+      "name": "Viajes Continentales",
+      "category": "agencia de viajes",
+      "processedAt": "2026-01-30T08:24:53.349Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "wimetours_|_agencia_de_viajes_y_turismo_en_cali_cali": {
+      "name": "WIMETOURS | Agencia de Viajes y Turismo en Cali",
+      "category": "agencia de viajes",
+      "processedAt": "2026-01-30T08:24:53.349Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "travelmania_-_agencia_de_viajes_cali": {
+      "name": "Travelmania - Agencia de Viajes",
+      "category": "agencia de viajes",
+      "processedAt": "2026-01-30T08:24:53.350Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "bp_boutique_cali_cali": {
+      "name": "Bp boutique cali",
+      "category": "boutique",
+      "processedAt": "2026-01-30T08:25:38.419Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "mela_boutique_sur_cali": {
+      "name": "MELA BOUTIQUE SUR",
+      "category": "boutique",
+      "processedAt": "2026-01-30T08:25:38.419Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "boutique_anny_fernández_cali": {
+      "name": "Boutique Anny Fernández",
+      "category": "boutique",
+      "processedAt": "2026-01-30T08:25:38.419Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "boutique_karol_benavides_cali": {
+      "name": "Boutique Karol Benavides",
+      "category": "boutique",
+      "processedAt": "2026-01-30T08:25:38.419Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "el_pulguero_de_artkyo_-_boutique_femenina_cali": {
+      "name": "El pulguero de Artkyo - Boutique Femenina",
+      "category": "boutique",
+      "processedAt": "2026-01-30T08:25:38.419Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "daesboutique_cali": {
+      "name": "DAESBOUTIQUE",
+      "category": "boutique",
+      "processedAt": "2026-01-30T08:25:38.419Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "calzado_bucaramanga_cali": {
+      "name": "Calzado Bucaramanga",
+      "category": "zapatería",
+      "processedAt": "2026-01-30T08:26:17.174Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "jey365_cali": {
+      "name": "JEY365",
+      "category": "zapatería",
+      "processedAt": "2026-01-30T08:26:17.174Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "calzatodo_san_nicolás_1_cali": {
+      "name": "Calzatodo San Nicolás 1",
+      "category": "zapatería",
+      "processedAt": "2026-01-30T08:26:17.174Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "zapatillas_tenis_cali_cali": {
+      "name": "Zapatillas Tenis Cali",
+      "category": "zapatería",
+      "processedAt": "2026-01-30T08:26:17.174Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "calzado_kondor_san_nicolás_-_cali_cali": {
+      "name": "Calzado Kondor San Nicolás - Cali",
+      "category": "zapatería",
+      "processedAt": "2026-01-30T08:26:17.174Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "francy_relojería_&_joyería_cali": {
+      "name": "FRANCY Relojería & Joyería",
+      "category": "joyería",
+      "processedAt": "2026-01-30T08:26:53.506Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "oro_laminado_18k_cali_|_joyeria_d'oré_san_andresito_del_sur_en_cali_cali": {
+      "name": "Oro laminado 18K Cali | Joyeria D'oré San Andresito Del Sur En Cali",
+      "category": "joyería",
+      "processedAt": "2026-01-30T08:26:53.506Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "joyeria_vip_oro_laminado_18k_cali": {
+      "name": "Joyeria vip oro laminado 18k",
+      "category": "joyería",
+      "processedAt": "2026-01-30T08:26:53.506Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "la_joya_cali": {
+      "name": "La Joya",
+      "category": "joyería",
+      "processedAt": "2026-01-30T08:26:53.506Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "🌹_loret_floral_-_floristería_en_cali_-_flores_cali_🌹_cali": {
+      "name": "🌹 Loret Floral - Floristería en Cali - Flores Cali 🌹",
+      "category": "floristería",
+      "processedAt": "2026-01-30T08:29:28.471Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "floristería_flores_de_cali_💐_arreglos_florales,_coronas_fúnebres_y_flores_a_domicilio._floristería_en_cali_colombia_cali": {
+      "name": "Floristería Flores de Cali 💐 Arreglos florales, Coronas Fúnebres y Flores a Domicilio. Floristería en Cali Colombia",
+      "category": "floristería",
+      "processedAt": "2026-01-30T08:29:28.471Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "💐_floristería_enviamos_flores_cali_🌹_|ramos_de_flores_|_arreglos_florales_|_coronas_funebres_|_floristería_en_cali_cali": {
+      "name": "💐 Floristería Enviamos Flores Cali 🌹 |Ramos de Flores | Arreglos Florales | Coronas Funebres | Floristería en Cali",
+      "category": "floristería",
+      "processedAt": "2026-01-30T08:29:28.471Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "floristeria_compra_flores_cali": {
+      "name": "Floristeria Compra Flores",
+      "category": "floristería",
+      "processedAt": "2026-01-30T08:29:28.471Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "🌹_floristería_rosas_cali_–_flores_a_domicilio_en_cali_🌸_cali": {
+      "name": "🌹 Floristería Rosas Cali – Flores a Domicilio en Cali 🌸",
+      "category": "floristería",
+      "processedAt": "2026-01-30T08:29:28.471Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "floristeria_petalos_de_miraflores_cali": {
+      "name": "FLORISTERIA PETALOS DE MIRAFLORES",
+      "category": "floristería",
+      "processedAt": "2026-01-30T08:29:28.471Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "floristeria_en_cali_|_el_jardin_secreto_cali": {
+      "name": "Floristeria en Cali | El Jardin Secreto",
+      "category": "floristería",
+      "processedAt": "2026-01-30T08:29:28.471Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "🌹_floristería_florecer_cali_💐_|_arreglos_florales:_coronas_fúnebres_|_ramos_de_flores_a_domicilio_|_floristerías_en_cali_cali": {
+      "name": "🌹 Floristería Florecer Cali 💐 | Arreglos florales: coronas fúnebres | Ramos de Flores a domicilio | Floristerías en Cali",
+      "category": "floristería",
+      "processedAt": "2026-01-30T08:29:28.471Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "floristería_rosa_de_sharon_cali_cali": {
+      "name": "Floristería rosa de Sharon cali",
+      "category": "floristería",
+      "processedAt": "2026-01-30T08:29:28.471Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "floristería_presentes_y_flores_cali": {
+      "name": "Floristería Presentes y Flores",
+      "category": "floristería",
+      "processedAt": "2026-01-30T08:29:28.471Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "floristería_angeluz_cali_🌺_arreglos_florales:_bouquets_de_rosas_y_coronas_fúnebres_🌼_floristerías_en_cali_💐_cali": {
+      "name": "Floristería Angeluz Cali 🌺 Arreglos Florales: Bouquets de rosas y Coronas Fúnebres 🌼 Floristerías en Cali 💐",
+      "category": "floristería",
+      "processedAt": "2026-01-30T08:29:28.471Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "papelería_y_miscelánea_el_arca_de_juan_cali": {
+      "name": "Papelería y Miscelánea El Arca de Juan",
+      "category": "papelería",
+      "processedAt": "2026-01-30T08:29:37.259Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "papelería_river_cali": {
+      "name": "Papelería River",
+      "category": "papelería",
+      "processedAt": "2026-01-30T08:29:37.259Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "papelería_la_cubana_cali": {
+      "name": "Papelería La Cubana",
+      "category": "papelería",
+      "processedAt": "2026-01-30T08:29:37.259Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "regalos_que_hablan_cali_cali": {
+      "name": "Regalos Que Hablan Cali",
+      "category": "tienda de regalos",
+      "processedAt": "2026-01-30T08:30:42.794Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "detalles_con_amor_lu_|_desayunos_sorpresa_|_detalles_en_cali_cali": {
+      "name": "Detalles con Amor Lu | Desayunos Sorpresa | Detalles en cali",
+      "category": "tienda de regalos",
+      "processedAt": "2026-01-30T08:30:42.794Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "papiro_tienda_de_regalos_cali": {
+      "name": "Papiro Tienda de Regalos",
+      "category": "tienda de regalos",
+      "processedAt": "2026-01-30T08:30:42.794Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "prettybox_col._(desayunos_sorpresa)_cali": {
+      "name": "PrettyBox_col. (Desayunos sorpresa)",
+      "category": "tienda de regalos",
+      "processedAt": "2026-01-30T08:30:42.794Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "d'regalo_cali": {
+      "name": "D'Regalo",
+      "category": "tienda de regalos",
+      "processedAt": "2026-01-30T08:30:42.794Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "desayunos_sorpresa_cali_|_garden_cali": {
+      "name": "Desayunos Sorpresa Cali | Garden",
+      "category": "tienda de regalos",
+      "processedAt": "2026-01-30T08:30:42.794Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "desayunos_sorpresa_cali_tienda_detalles_monlop_cali": {
+      "name": "Desayunos Sorpresa Cali Tienda Detalles MonLop",
+      "category": "tienda de regalos",
+      "processedAt": "2026-01-30T08:30:42.794Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "tiendas_más_que_un_detalle_cali": {
+      "name": "Tiendas Más que Un Detalle",
+      "category": "tienda de regalos",
+      "processedAt": "2026-01-30T08:30:42.794Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "librería_el_buen_samaritano_cali": {
+      "name": "Librería El Buen Samaritano",
+      "category": "librería",
+      "processedAt": "2026-01-30T08:31:24.253Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "librería_san_pablo_cali": {
+      "name": "Librería San Pablo",
+      "category": "librería",
+      "processedAt": "2026-01-30T08:31:24.253Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "librería_troya_cali": {
+      "name": "Librería Troya",
+      "category": "librería",
+      "processedAt": "2026-01-30T08:31:24.253Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "libreria_y_papeleria_atenas_vip_cali": {
+      "name": "Libreria Y Papeleria Atenas VIP",
+      "category": "librería",
+      "processedAt": "2026-01-30T08:31:24.253Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "libreria_nacional_cali": {
+      "name": "LIBRERIA NACIONAL",
+      "category": "librería",
+      "processedAt": "2026-01-30T08:31:24.253Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "artesanías_la_caleñita_cali": {
+      "name": "Artesanías La Caleñita",
+      "category": "tienda de artesanías",
+      "processedAt": "2026-01-30T08:32:16.545Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "artesanías_de_mi_tierra_querida_cali": {
+      "name": "Artesanías de Mi Tierra Querida",
+      "category": "tienda de artesanías",
+      "processedAt": "2026-01-30T08:32:16.545Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "ekia_artesanias_cali_cali": {
+      "name": "Ekia Artesanias Cali",
+      "category": "tienda de artesanías",
+      "processedAt": "2026-01-30T08:32:16.545Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "opalo_artesanias_cali": {
+      "name": "Opalo Artesanias",
+      "category": "tienda de artesanías",
+      "processedAt": "2026-01-30T08:32:16.545Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "cali_abstracto_artesanias_cali": {
+      "name": "Cali Abstracto artesanias",
+      "category": "tienda de artesanías",
+      "processedAt": "2026-01-30T08:32:16.545Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "fabrica_de_figuras_en_cerámicas_arte_y_naturaleza_cali": {
+      "name": "Fabrica de figuras en Cerámicas Arte y Naturaleza",
+      "category": "tienda de artesanías",
+      "processedAt": "2026-01-30T08:32:16.545Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "academia_musicarte_cali": {
+      "name": "Academia Musicarte",
+      "category": "academia de música",
+      "processedAt": "2026-01-30T08:32:56.476Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "academia_bel_canto_cali": {
+      "name": "Academia Bel Canto",
+      "category": "academia de música",
+      "processedAt": "2026-01-30T08:32:56.476Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "escuela_de_música_desepaz_cali": {
+      "name": "Escuela de Música Desepaz",
+      "category": "academia de música",
+      "processedAt": "2026-01-30T08:32:56.476Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "salsa_swing_escuela_de_baile_salsa&bachata/aerorumba/bailoterapia/zumba_en_cali_cali": {
+      "name": "SALSA SWING Escuela de Baile Salsa&Bachata/AeroRUMBA/Bailoterapia/Zumba en Cali",
+      "category": "escuela de baile",
+      "processedAt": "2026-01-30T08:33:40.005Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "step_dance_escuela_de_baile_cali": {
+      "name": "Step dance escuela de baile",
+      "category": "escuela de baile",
+      "processedAt": "2026-01-30T08:33:40.005Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "dance_factory_studios_(granada)_|_salsa,_bachata,_merengue,_hip_hop,_twerk_|_escuela_de_baile_cali": {
+      "name": "Dance Factory Studios (Granada) | Salsa, Bachata, Merengue, Hip Hop, Twerk | Escuela de Baile",
+      "category": "escuela de baile",
+      "processedAt": "2026-01-30T08:33:40.005Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "feels_dance_academy_cali": {
+      "name": "FEELS DANCE ACADEMY",
+      "category": "escuela de baile",
+      "processedAt": "2026-01-30T08:33:40.005Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "dance_factory_studios_(salon_cristal)_|_salsa,_bachata,_merengue,_hip_hop_|_escuela_de_baile_cali": {
+      "name": "Dance Factory Studios (Salon Cristal) | Salsa, Bachata, Merengue, Hip Hop | Escuela de Baile",
+      "category": "escuela de baile",
+      "processedAt": "2026-01-30T08:33:40.005Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "centro_de_idiomas_ula_|_cali_cali": {
+      "name": "Centro de idiomas ULA | Cali",
+      "category": "centro de idiomas",
+      "processedAt": "2026-01-30T08:34:56.609Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "berlitz_cali_-_santa_mónica_cali": {
+      "name": "Berlitz Cali - Santa Mónica",
+      "category": "centro de idiomas",
+      "processedAt": "2026-01-30T08:34:56.609Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "learn_english_|_sede_tequendama_cali": {
+      "name": "Learn English | Sede Tequendama",
+      "category": "centro de idiomas",
+      "processedAt": "2026-01-30T08:34:56.609Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "centro_cultural_colombo_americano_cali": {
+      "name": "Centro Cultural Colombo Americano",
+      "category": "centro de idiomas",
+      "processedAt": "2026-01-30T08:34:56.609Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "fast_english_international:_instituto_de_inglés_en_cali_cali": {
+      "name": "Fast English International: Instituto de Inglés en Cali",
+      "category": "centro de idiomas",
+      "processedAt": "2026-01-30T08:34:56.609Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "centro_cultural_colombo_americano_sede_sur_cali": {
+      "name": "Centro Cultural Colombo Americano Sede Sur",
+      "category": "centro de idiomas",
+      "processedAt": "2026-01-30T08:34:56.609Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "mecánico_automotriz_a_domicilio_m&d_cali": {
+      "name": "Mecánico automotriz a domicilio M&D",
+      "category": "taller mecánico",
+      "processedAt": "2026-01-30T08:36:35.879Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "taller_automotriz_instinto_mecánico_especialista_en_renault_cali": {
+      "name": "Taller Automotriz Instinto Mecánico especialista en Renault",
+      "category": "taller mecánico",
+      "processedAt": "2026-01-30T08:36:35.879Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "taller_automotriz_la_bendición_cali": {
+      "name": "Taller automotriz la Bendición",
+      "category": "taller mecánico",
+      "processedAt": "2026-01-30T08:36:35.879Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "mecánico_automotriz_a_domicilio_cali": {
+      "name": "MECÁNICO AUTOMOTRIZ A DOMICILIO",
+      "category": "taller mecánico",
+      "processedAt": "2026-01-30T08:36:35.879Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "talleres_a_domicilio_cali": {
+      "name": "Talleres a Domicilio",
+      "category": "taller mecánico",
+      "processedAt": "2026-01-30T08:36:35.879Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "servigran_centro_automotriz_-_pintura_automotriz_cali": {
+      "name": "Servigran Centro Automotriz - Pintura Automotriz",
+      "category": "taller mecánico",
+      "processedAt": "2026-01-30T08:36:35.879Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "taller_automotriz_vides_kr12_#2256_cali": {
+      "name": "Taller automotriz vides kr12 #2256",
+      "category": "taller mecánico",
+      "processedAt": "2026-01-30T08:36:35.879Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "taller_monaco_automotriz_cali": {
+      "name": "TALLER MONACO AUTOMOTRIZ",
+      "category": "taller mecánico",
+      "processedAt": "2026-01-30T08:36:35.879Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "mecánico_a_domicilio_orión_cali": {
+      "name": "Mecánico a Domicilio orión",
+      "category": "taller mecánico",
+      "processedAt": "2026-01-30T08:36:35.879Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "serviteca_innovación_automotriz_la_campiña_cali": {
+      "name": "Serviteca Innovación Automotriz La Campiña",
+      "category": "taller mecánico",
+      "processedAt": "2026-01-30T08:36:35.879Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "lavadero_la_burbuja_cali": {
+      "name": "Lavadero La Burbuja",
+      "category": "lavadero de autos",
+      "processedAt": "2026-01-30T08:36:52.688Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "lavadero_auto_spa_la_70_cali": {
+      "name": "LAVADERO AUTO SPA LA 70",
+      "category": "lavadero de autos",
+      "processedAt": "2026-01-30T08:36:52.688Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "lavadero_la_44_cali": {
+      "name": "LAVADERO LA 44",
+      "category": "lavadero de autos",
+      "processedAt": "2026-01-30T08:36:52.688Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "lavautos_j&m_cali": {
+      "name": "Lavautos J&M",
+      "category": "lavadero de autos",
+      "processedAt": "2026-01-30T08:36:52.688Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "motor_wash_detailing_cali": {
+      "name": "Motor Wash Detailing",
+      "category": "lavadero de autos",
+      "processedAt": "2026-01-30T08:36:52.688Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "lavadero_las_palmas_cali": {
+      "name": "LAVADERO LAS PALMAS",
+      "category": "lavadero de autos",
+      "processedAt": "2026-01-30T08:36:52.688Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "lavamotos_la_autopista_cali": {
+      "name": "lavamotos LA AUTOPISTA",
+      "category": "lavadero de autos",
+      "processedAt": "2026-01-30T08:36:52.688Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "cellpower_celulares_iphove_nuevos_y_usados_cali_-_compra_cali": {
+      "name": "CELLPOWER CELULARES IPHOVE NUEVOS Y USADOS CALI - COMPRA",
+      "category": "reparación de celulares",
+      "processedAt": "2026-01-30T08:37:43.230Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "moviltel_cali_cali": {
+      "name": "Moviltel Cali",
+      "category": "reparación de celulares",
+      "processedAt": "2026-01-30T08:37:43.230Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "power_phone_cali_cali": {
+      "name": "Power Phone Cali",
+      "category": "reparación de celulares",
+      "processedAt": "2026-01-30T08:37:43.230Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "jc_reparaciones_soluciones_tecnológicas_cali": {
+      "name": "JC REPARACIONES Soluciones Tecnológicas",
+      "category": "reparación de celulares",
+      "processedAt": "2026-01-30T08:37:43.230Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "jg_expertos_en_pantallas_cali": {
+      "name": "JG Expertos en pantallas",
+      "category": "reparación de celulares",
+      "processedAt": "2026-01-30T08:37:43.230Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "antonio_ordoñez-electricista_residencial_cali": {
+      "name": "Antonio Ordoñez-Electricista Residencial",
+      "category": "electricista",
+      "processedAt": "2026-01-30T08:38:42.647Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "red_electricistas_cali": {
+      "name": "Red Electricistas",
+      "category": "electricista",
+      "processedAt": "2026-01-30T08:38:42.647Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "electricistajuliogarces_cali": {
+      "name": "Electricistajuliogarces",
+      "category": "electricista",
+      "processedAt": "2026-01-30T08:38:42.647Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "eléctrico_cali_cali": {
+      "name": "Eléctrico cali",
+      "category": "electricista",
+      "processedAt": "2026-01-30T08:38:42.647Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "master_electrico_del_valle_s.a_cali": {
+      "name": "Master Electrico del Valle S.A",
+      "category": "electricista",
+      "processedAt": "2026-01-30T08:38:42.647Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "multiservicios_jym_cali_(electricista,_aires_acondicionados,_soportes_tv)_cali": {
+      "name": "Multiservicios JyM Cali (Electricista, Aires Acondicionados, Soportes TV)",
+      "category": "electricista",
+      "processedAt": "2026-01-30T08:38:42.647Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "abaacol_destapamos_cali": {
+      "name": "Abaacol Destapamos",
+      "category": "plomero",
+      "processedAt": "2026-01-30T08:39:50.245Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "plomeros_y_destapes_servicio_de_emergencia_24/7_cali": {
+      "name": "Plomeros y destapes servicio de emergencia 24/7",
+      "category": "plomero",
+      "processedAt": "2026-01-30T08:39:50.245Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "plomeros_cali_cali": {
+      "name": "PLOMEROS CALI",
+      "category": "plomero",
+      "processedAt": "2026-01-30T08:39:50.245Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "plomero_cali_|_plomeultra_cali": {
+      "name": "Plomero Cali | PlomeUltra",
+      "category": "plomero",
+      "processedAt": "2026-01-30T08:39:50.245Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "plomeros_en_cali_sur_cali": {
+      "name": "Plomeros En Cali Sur",
+      "category": "plomero",
+      "processedAt": "2026-01-30T08:39:50.245Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "plomeros_cali_24_horas_cali": {
+      "name": "Plomeros Cali 24 horas",
+      "category": "plomero",
+      "processedAt": "2026-01-30T08:39:50.245Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "plomeros_a_la_mano_cali_-_expertos_en_destape_de_tuberías_cali": {
+      "name": "Plomeros a la Mano Cali - Expertos en Destape de Tuberías",
+      "category": "plomero",
+      "processedAt": "2026-01-30T08:39:50.245Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "plomeros_en_cali_cali": {
+      "name": "PLOMEROS EN CALI",
+      "category": "plomero",
+      "processedAt": "2026-01-30T08:39:50.245Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "carpinteria_jm_cali": {
+      "name": "Carpinteria JM",
+      "category": "carpintería",
+      "processedAt": "2026-01-30T08:40:24.127Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "abi_carpinteria_cali": {
+      "name": "Abi Carpinteria",
+      "category": "carpintería",
+      "processedAt": "2026-01-30T08:40:24.127Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "carpinteria_la_moderna_cali": {
+      "name": "Carpinteria La Moderna",
+      "category": "carpintería",
+      "processedAt": "2026-01-30T08:40:24.127Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "carpinterías_en_cali_cali": {
+      "name": "Carpinterías en cali",
+      "category": "carpintería",
+      "processedAt": "2026-01-30T08:40:24.127Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "vidrios_cali-sur_cali": {
+      "name": "VIDRIOS CALI-SUR",
+      "category": "vidriería",
+      "processedAt": "2026-01-30T08:40:30.910Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "vidrios_y_aluminio_la_43_cali": {
+      "name": "Vidrios y Aluminio la 43",
+      "category": "vidriería",
+      "processedAt": "2026-01-30T08:40:30.910Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "tapiceria_restauramos_hogares_cali": {
+      "name": "Tapiceria Restauramos Hogares",
+      "category": "tapicería",
+      "processedAt": "2026-01-30T08:41:20.270Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "grupo_retapizar_cali_retapizados_y_tapiceria_global_cali": {
+      "name": "Grupo Retapizar Cali Retapizados Y Tapiceria Global",
+      "category": "tapicería",
+      "processedAt": "2026-01-30T08:41:20.270Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "tapiceria_y_muebles_carlos_cali": {
+      "name": "TAPICERIA Y MUEBLES CARLOS",
+      "category": "tapicería",
+      "processedAt": "2026-01-30T08:41:20.270Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "muebles_cami_-_pintura_y_retapizados_en_cali_cali": {
+      "name": "Muebles Cami - Pintura y Retapizados en Cali",
+      "category": "tapicería",
+      "processedAt": "2026-01-30T08:41:20.270Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "tapiceria_autostyle_cali": {
+      "name": "Tapiceria AutoStyle",
+      "category": "tapicería",
+      "processedAt": "2026-01-30T08:41:20.270Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "la_casa_del_tapicero_cali": {
+      "name": "LA CASA DEL TAPICERO",
+      "category": "tapicería",
+      "processedAt": "2026-01-30T08:41:20.270Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "cerrajeria_cali_llaves_varela_cali": {
+      "name": "Cerrajeria Cali llaves varela",
+      "category": "cerrajería 24h",
+      "processedAt": "2026-01-30T08:42:32.360Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "cerrajero_cali_sur_-_valle_del_lili_-_bochalema_caney_cerrajeros_cali_sur_cali": {
+      "name": "CERRAJERO CALI SUR - VALLE DEL LILI - BOCHALEMA CANEY CERRAJEROS CALI SUR",
+      "category": "cerrajería 24h",
+      "processedAt": "2026-01-30T08:42:32.360Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "cerrajeros_jr_cali": {
+      "name": "Cerrajeros JR",
+      "category": "cerrajería 24h",
+      "processedAt": "2026-01-30T08:42:32.360Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "llaves_con_chip_cali": {
+      "name": "llaves con chip",
+      "category": "cerrajería 24h",
+      "processedAt": "2026-01-30T08:42:32.360Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "edullaves_cerrajero_en_cali_servicio_a_domicilio_24/7_cali": {
+      "name": "Edullaves Cerrajero en cali servicio a domicilio 24/7",
+      "category": "cerrajería 24h",
+      "processedAt": "2026-01-30T08:42:32.360Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "cerrajero_en_cali_cali": {
+      "name": "Cerrajero en cali",
+      "category": "cerrajería 24h",
+      "processedAt": "2026-01-30T08:42:32.360Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "cerrajeros_sur_c/s_cali_24_horas_cali": {
+      "name": "Cerrajeros sur c/s cali 24 horas",
+      "category": "cerrajería 24h",
+      "processedAt": "2026-01-30T08:42:32.360Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "extin_plagas_cali": {
+      "name": "extin plagas",
+      "category": "fumigación",
+      "processedAt": "2026-01-30T08:43:04.691Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "control_experts_cali": {
+      "name": "Control Experts",
+      "category": "fumigación",
+      "processedAt": "2026-01-30T08:43:04.692Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "palmera_junior_cali,_control_de_plagas_cali": {
+      "name": "Palmera Junior Cali, control de plagas",
+      "category": "fumigación",
+      "processedAt": "2026-01-30T08:43:04.692Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "tecniambiental_de_colombia_sas_cali": {
+      "name": "tecniambiental de colombia sas",
+      "category": "fumigación",
+      "processedAt": "2026-01-30T08:43:04.692Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "trasteos_y_mudanzas_la_calidosa_cali": {
+      "name": "Trasteos y Mudanzas La Calidosa",
+      "category": "mudanzas",
+      "processedAt": "2026-01-30T08:44:21.064Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "mudanzas_cali_jp_cali": {
+      "name": "MUDANZAS CALI JP",
+      "category": "mudanzas",
+      "processedAt": "2026-01-30T08:44:21.064Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "cali_mudanzas_cali": {
+      "name": "CALI MUDANZAS",
+      "category": "mudanzas",
+      "processedAt": "2026-01-30T08:44:21.064Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "servimudanzas_y_trasteos_cali_cali": {
+      "name": "Servimudanzas y Trasteos Cali",
+      "category": "mudanzas",
+      "processedAt": "2026-01-30T08:44:21.064Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "acarreos_cáucaso_cali": {
+      "name": "Acarreos Cáucaso",
+      "category": "mudanzas",
+      "processedAt": "2026-01-30T08:44:21.064Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "mudanzas_gómez_cali": {
+      "name": "Mudanzas Gómez",
+      "category": "mudanzas",
+      "processedAt": "2026-01-30T08:44:21.064Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "mudanza_(tetrix)_trasteo_cali": {
+      "name": "Mudanza (TETRIX) Trasteo",
+      "category": "mudanzas",
+      "processedAt": "2026-01-30T08:44:21.064Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "mudanzas_y_trasteos_salazar_cali": {
+      "name": "Mudanzas y Trasteos Salazar",
+      "category": "mudanzas",
+      "processedAt": "2026-01-30T08:44:21.064Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "tetris_trasteos_cali": {
+      "name": "Tetris Trasteos",
+      "category": "mudanzas",
+      "processedAt": "2026-01-30T08:44:21.064Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "transportes_y_mudanzas_a_un_click_cali": {
+      "name": "TRANSPORTES Y MUDANZAS A UN CLICK",
+      "category": "mudanzas",
+      "processedAt": "2026-01-30T08:44:21.064Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "hogarú_cali_cali": {
+      "name": "Hogarú Cali",
+      "category": "limpieza profesional",
+      "processedAt": "2026-01-30T08:45:12.381Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "rapiaseo_s.a.s._cali": {
+      "name": "RAPIASEO S.A.S.",
+      "category": "limpieza profesional",
+      "processedAt": "2026-01-30T08:45:12.381Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "aristiclean_limpieza_especializada_cali": {
+      "name": "ARISTICLEAN Limpieza Especializada",
+      "category": "limpieza profesional",
+      "processedAt": "2026-01-30T08:45:12.381Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "limpio_colombia_–_servicios_de_aseo_y_mantenimiento_en_cali_cali": {
+      "name": "Limpio Colombia – Servicios de Aseo y Mantenimiento en Cali",
+      "category": "limpieza profesional",
+      "processedAt": "2026-01-30T08:45:12.381Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "royal_inmuebles_|_inmobiliaria_en_cali_cali": {
+      "name": "Royal Inmuebles | Inmobiliaria en cali",
+      "category": "inmobiliaria",
+      "processedAt": "2026-01-30T08:46:17.896Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "inmobiliaria_cima_cali": {
+      "name": "Inmobiliaria Cima",
+      "category": "inmobiliaria",
+      "processedAt": "2026-01-30T08:46:17.896Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "a&c_inmobiliarios_cali": {
+      "name": "A&C Inmobiliarios",
+      "category": "inmobiliaria",
+      "processedAt": "2026-01-30T08:46:17.896Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "adis_inmobiliaria_y_constructora_cali": {
+      "name": "ADIS Inmobiliaria Y Constructora",
+      "category": "inmobiliaria",
+      "processedAt": "2026-01-30T08:46:17.896Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "inmobiliaria_colhouse_cali": {
+      "name": "Inmobiliaria Colhouse",
+      "category": "inmobiliaria",
+      "processedAt": "2026-01-30T08:46:17.896Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "ospina_perez_inmobiliaria_cali": {
+      "name": "Ospina Perez Inmobiliaria",
+      "category": "inmobiliaria",
+      "processedAt": "2026-01-30T08:46:17.896Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "constructora_normandia_cali": {
+      "name": "Constructora Normandia",
+      "category": "constructora",
+      "processedAt": "2026-01-30T08:46:45.640Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "constructora_solanillas_cali": {
+      "name": "Constructora Solanillas",
+      "category": "constructora",
+      "processedAt": "2026-01-30T08:46:45.640Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "aragón_remodelaciones_cali": {
+      "name": "Aragón Remodelaciones",
+      "category": "empresa de remodelación",
+      "processedAt": "2026-01-30T08:47:16.749Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "remodelaciones_y_acabados_vinitex_cali": {
+      "name": "Remodelaciones y Acabados VINITEX",
+      "category": "empresa de remodelación",
+      "processedAt": "2026-01-30T08:47:16.749Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    },
+    "modernize_by_inhouse_cali": {
+      "name": "Modernize by Inhouse",
+      "category": "empresa de remodelación",
+      "processedAt": "2026-01-30T08:47:16.749Z",
+      "hasWebsite": true,
+      "needsRedesign": true
+    },
+    "filtbar_group_s.a.s._cali": {
+      "name": "Filtbar Group S.A.S.",
+      "category": "empresa de remodelación",
+      "processedAt": "2026-01-30T08:47:16.749Z",
+      "hasWebsite": false,
+      "needsRedesign": false
+    }
+  },
+  "lastRun": "2026-01-30T08:47:16.751Z",
+  "totalProcessed": 335
+}

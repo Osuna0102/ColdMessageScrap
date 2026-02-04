@@ -21,7 +21,6 @@ export async function POST(request: NextRequest) {
       phone,
       website,
       contacted: false,
-      interested: null,
       userId: 1, // TODO: get from auth
       messages: [],
       createdAt: new Date().toISOString(),
